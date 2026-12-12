@@ -1,8 +1,14 @@
 # quittiert-deploy
 
+[![Deploy on blitz.cloud](https://blitz.cloud/badge/deploy.svg)](https://dashboard.blitz.cloud/new?repo=https://github.com/dirkschmid/quittiert-deploy&src=readme)
+
 Startet [quittiert](https://github.com/dirkschmid/quittiert) aus dem fertigen Release-Image `ghcr.io/dirkschmid/quittiert:latest`, ohne den Quellcode selbst zu bauen.
 
 Gedacht für Plattformen, die nur ein Git-Repo mit `Dockerfile` annehmen. Der Build von quittiert aus dem Quellcode braucht deutlich mehr als 1 GB Arbeitsspeicher; dieses Dockerfile holt nur das fertige Image und läuft auch in kleinen Paketen mit 512 MB.
+
+## Mit einem Klick bei blitz.cloud
+
+Der Knopf oben öffnet [blitz.cloud](https://blitz.cloud/de/) mit diesem Repo. blitz.cloud erkennt Port und Speicherordner aus dem Dockerfile. Danach unter **Umgebung** `SETUP_CODE` setzen (oder den Code aus den Logs nehmen) und unter **Einstellungen › Erweitert › Größe** mindestens **Mittel** wählen. Die ganze Anleitung: [Einrichten ohne Technik](https://github.com/dirkschmid/quittiert/blob/main/docs/einrichten-ohne-technik.md).
 
 ## Einstellungen beim Anbieter
 
